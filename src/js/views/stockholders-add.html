@@ -1,0 +1,21 @@
+<div class="oj-hybrid-padding">
+  <h3>Register Stockholder</h3>
+
+  <oj-form-layout max-columns="2" direction="row">
+    <oj-input-number label-hint="DMAT Account No" value="{{newHolderDmatAccNo}}"></oj-input-number>
+    <oj-input-text label-hint="First Name" value="{{newHolderFname}}"></oj-input-text>
+    <oj-input-text label-hint="Last Name" value="{{newHolderLname}}"></oj-input-text>
+    <oj-input-text label-hint="Email" value="{{newHolderEmail}}"></oj-input-text>
+    <oj-input-text label-hint="Mobile" value="{{newHolderMobile}}"></oj-input-text>
+    <oj-input-date-picker label-hint="Date of Birth" value="{{newHolderDob}}"></oj-input-date-picker>
+    <oj-input-text label-hint="UID" value="{{newHolderUid}}"></oj-input-text>
+    <oj-input-password label-hint="Password" value="{{newHolderPwd}}"></oj-input-password>
+
+    <div>
+      <oj-button on-oj-action="[[createHolder]]">Create</oj-button>
+      <a href="#stockholders-list" style="margin-left: 1rem;">
+        <oj-button>Back to list</oj-button>
+      </a>
+    </div>
+  </oj-form-layout>
+</div>

@@ -1,0 +1,29 @@
+<div class="oj-hybrid-padding">
+  <h3>Stockholders</h3>
+
+  <!-- Login -->
+  <oj-form-layout>
+    <oj-input-text label-hint="Holder UID" value="{{holderUid}}"></oj-input-text>
+    <oj-input-text label-hint="Password" value="{{holderPwd}}" type="password"></oj-input-text>
+    <oj-button on-oj-action="[[login]]">Login</oj-button>
+  </oj-form-layout>
+  <p>DMAT Account: <span data-bind="text: dmatAccNo"></span></p>
+
+  <!-- Create Holder -->
+  <h4>Add Stockholder</h4>
+  <oj-form-layout>
+    <oj-input-text label-hint="Name" value="{{newHolderName}}"></oj-input-text>
+    <oj-input-text label-hint="UID" value="{{newHolderUid}}"></oj-input-text>
+    <oj-input-text label-hint="Password" value="{{newHolderPwd}}" type="password"></oj-input-text>
+    <oj-button on-oj-action="[[createHolder]]">Create</oj-button>
+  </oj-form-layout>
+
+  <!-- Table -->
+  <h4>All Stockholders</h4>
+  <oj-table data="[[holdersDP]]" display="grid"
+            columns='[{"headerText":"ID","field":"id"},
+                      {"headerText":"Name","field":"holderName"},
+                      {"headerText":"UID","field":"holderUid"},
+                      {"headerText":"Delete","renderer":"deleteRenderer"}]'>
+  </oj-table>
+</div>

@@ -1,0 +1,27 @@
+<div class="oj-hybrid-padding">
+  <h3>All Stockholders</h3>
+
+  <!-- simple table (keeps it small & clear) -->
+  <table style="width:100%; margin-top:1rem; border-collapse: collapse;">
+    <thead style="text-align:left; border-bottom: 1px solid #ddd;">
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>UID</th>
+        <th>DMAT</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody data-bind="foreach: holders">
+      <tr style="border-bottom: 1px solid #f1f1f1;">
+        <td data-bind="text: id"></td>
+        <td data-bind="text: holderName"></td>
+        <td data-bind="text: holderUid"></td>
+        <td data-bind="text: dmatAccNo"></td>
+        <td>
+          <oj-button on-oj-action="[[function (event) { $component.deleteHolder($data) }]]">Delete</oj-button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

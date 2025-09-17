@@ -1,0 +1,14 @@
+<div class="oj-hybrid-padding">
+  <h3>Holder Login</h3>
+
+  <oj-form-layout>
+    <oj-input-text label-hint="Holder UID" value="{{holderUid}}"></oj-input-text>
+    <oj-c-input-password label-hint="Password" value="{{holderPwd}}" type="password"></oj-c-input-password>
+    <div>
+      <oj-button on-oj-action="[[login]]">Login</oj-button>
+      <a href="#stockholders-list" style="margin-left: 1rem;"><oj-button>Back to list</oj-button></a>
+    </div>
+  </oj-form-layout>
+
+  <p>DMAT Account: <span data-bind="text: dmatAccNo"></span></p>
+</div>

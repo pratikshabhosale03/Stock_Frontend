@@ -1,0 +1,24 @@
+<div class="oj-hybrid-padding">
+  <h3>Stock Holdings</h3>
+
+  <oj-form-layout>
+    <oj-input-text label-hint="DMAT Account No" value="{{dmatAccNo}}"></oj-input-text>
+    <oj-button on-oj-action="[[loadHoldings]]">Load Holdings</oj-button>
+  </oj-form-layout>
+
+  <h4>Holdings with Valuation</h4>
+  <oj-table data="[[holdingsDP]]" display="grid"
+            columns='[{"headerText":"Stock Name","field":"stockName"},
+                      {"headerText":"Stock Price","field":"price"},
+                      {"headerText":"Quantity","field":"quantity"},
+                      {"headerText":"Current Value","field":"valuation"}]'>
+  </oj-table>
+
+  <h4>Buy/Sell Shares</h4>
+  <oj-form-layout>
+    <oj-input-text label-hint="Stock ID" value="{{stockId}}"></oj-input-text>
+    <oj-input-text label-hint="Quantity" value="{{quantity}}"></oj-input-text>
+    <oj-button on-oj-action="[[buyShares]]">Buy</oj-button>
+    <oj-button on-oj-action="[[sellShares]]">Sell</oj-button>
+  </oj-form-layout>
+</div>
